@@ -1,0 +1,31 @@
+movie_id,title,genres
+1,The Dark Knight,Action|Crime|Drama
+2,Inception,Action|Sci-Fi|Thriller
+3,Interstellar,Adventure|Drama|Sci-Fi
+4,The Shawshank Redemption,Drama
+5,Pulp Fiction,Crime|Drama
+6,Forrest Gump,Drama|Romance
+7,The Matrix,Action|Sci-Fi
+8,Fight Club,Drama|Thriller
+9,Goodfellas,Crime|Drama
+10,The Godfather,Crime|Drama
+11,3 Idiots,Comedy|Drama
+12,Dangal,Biography|Drama|Sport
+13,Zindagi Na Milegi Dobara,Adventure|Comedy|Drama
+14,Dil Chahta Hai,Comedy|Drama|Romance
+15,Lagaan,Adventure|Drama|Sport
+16,Andaz Apna Apna,Comedy
+17,Gully Boy,Drama|Music
+18,PK,Comedy|Drama|Sci-Fi
+19,Queen,Comedy|Drama
+20,Barfi,Comedy|Drama|Romance
+21,Avengers Endgame,Action|Adventure|Sci-Fi
+22,Spider-Man Into the Spider-Verse,Animation|Action|Adventure
+23,Toy Story,Animation|Comedy|Family
+24,Coco,Animation|Family|Music
+25,The Lion King,Animation|Drama|Family
+26,La La Land,Comedy|Drama|Music|Romance
+27,Whiplash,Drama|Music
+28,Parasite,Drama|Thriller
+29,Joker,Crime|Drama|Thriller
+30,The Social Network,Biography|Drama
